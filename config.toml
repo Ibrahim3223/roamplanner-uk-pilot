@@ -1,0 +1,8 @@
+baseURL = "/"
+languageCode = "en-gb"
+title = "Roam Planner"
+enableRobotsTXT = true
+
+[params]
+  country = "uk"
+  disclaimer = "Roam Planner is an independent travel guide. Not affiliated with any official authority. Information may change; verify details on official sources."

@@ -1,0 +1,36 @@
+{{ define "main" }}
+  <h1>Roam Planner</h1>
+  <p class="lead">Find what’s worth visiting, uncover hidden gems, and build a day-by-day plan for the UK pilot. This is a skeleton build (templates only).</p>
+
+  <div class="section grid cols-3">
+    <div class="card"><div class="card-body">
+      <div class="card-kicker">Explore</div>
+      <div class="card-title"><a href="{{ "/uk/cities/" | relURL }}">Cities</a></div>
+      <p>Start with a city hub and drill down into places.</p>
+    </div></div>
+
+    <div class="card"><div class="card-body">
+      <div class="card-kicker">Explore</div>
+      <div class="card-title"><a href="{{ "/uk/categories/" | relURL }}">Categories</a></div>
+      <p>Browse by theme: castles, museums, viewpoints, and more.</p>
+    </div></div>
+
+    <div class="card"><div class="card-body">
+      <div class="card-kicker">Plan</div>
+      <div class="card-title"><a href="{{ "/uk/trip-planner/" | relURL }}">Trip Planner</a></div>
+      <p>Create a 1/3/7 day itinerary (MVP placeholder).</p>
+    </div></div>
+  </div>
+
+  <div class="section">
+    <h2>Test Pages</h2>
+    <p>These are placeholder pages to verify routing and templates.</p>
+    <ul>
+      <li><a href="{{ "/uk/places/stonehenge/" | relURL }}">Place: Stonehenge</a></li>
+      <li><a href="{{ "/uk/cities/london/" | relURL }}">City: London</a></li>
+      <li><a href="{{ "/uk/categories/castles/" | relURL }}">Category: Castles</a></li>
+      <li><a href="{{ "/uk/blog/test-post/" | relURL }}">Blog: Test Post</a></li>
+      <li><a href="{{ "/uk/trip-planner/" | relURL }}">Trip Planner</a></li>
+    </ul>
+  </div>
+{{ end }}

@@ -1,0 +1,38 @@
+{
+  "qid": "Q123",
+  "name": "Stonehenge (sample)",
+  "slug": "stonehenge",
+  "fetched_at": "2026-01-09T22:55:53Z",
+  "source_url": "https://www.wikidata.org/wiki/Q123",
+  "coordinates": {
+    "lat": 51.1789,
+    "lon": -1.8262
+  },
+  "location": {
+    "country_code": "GB",
+    "country_name": "United Kingdom",
+    "region": null,
+    "city": "Salisbury",
+    "city_qid": null
+  },
+  "types": [
+    {
+      "qid": "Q839954",
+      "label": "archaeological site"
+    }
+  ],
+  "category_tags": [
+    "history"
+  ],
+  "designations": [],
+  "importance_score": 90,
+  "is_hidden_gem": false,
+  "image": null,
+  "description": null,
+  "website": null,
+  "opening_hours": null,
+  "fees": null,
+  "getting_there": null,
+  "sitelinks_count": 50,
+  "statements_count": 55
+}
